@@ -26,7 +26,7 @@ These three screenshots show one sports-domain exploration: a map of candidate a
 
 ## Install
 
-From your project root, clone the repository into the agent's project skill directory. While this repository is private, GitHub access is required.
+From your project root, clone the repository into the agent's project skill directory.
 
 ```sh
 # Codex
