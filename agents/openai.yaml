@@ -1,0 +1,13 @@
+interface:
+  display_name: "Cauldron"
+  short_description: "Map open repos and paid software into useful possibilities"
+  default_prompt: "Use $cauldron to explore this focus, rank relevant open-source repositories, map commercial workflows with REA, and explain the strongest combinations and remaining gaps."
+  icon_small: "assets/icon.svg"
+  icon_large: "assets/icon.svg"
+policy:
+  allow_implicit_invocation: false
+  products:
+  - "chatgpt"
+  - "codex"
+  - "api"
+  - "atlas"
